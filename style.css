@@ -462,3 +462,63 @@ color:#009999;
     object-fit: contain;
     border-radius: 50%;
 }
+@media(max-width:768px){
+
+header{
+    padding:30px 15px;
+}
+
+header h1{
+    font-size:30px;
+}
+
+header p{
+    font-size:18px;
+}
+
+nav{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+    padding:15px;
+}
+
+nav a{
+    font-size:18px;
+}
+
+section{
+    padding:15px;
+}
+
+.card-box{
+    flex-direction:column;
+    text-align:center;
+}
+
+.cards{
+    grid-template-columns:1fr;
+    padding:15px;
+}
+
+.resume-img{
+    width:150px;
+    height:150px;
+}
+
+.teacher-box{
+    flex-direction:column;
+    text-align:center;
+}
+
+.teacher-image img{
+    width:100%;
+    max-width:300px;
+}
+
+.teacher-text{
+    font-size:20px;
+}
+
+}
